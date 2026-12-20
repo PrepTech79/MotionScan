@@ -135,3 +135,14 @@ No proprietary Windows executable, DLL, or firmware is included or required.
 The original project code and documentation are released under the MIT licence.
 See LICENSE for the terms. Third-party hardware and software names remain
 the property of their respective owners. No third-party binaries are distributed.
+
+## Optional plugins
+
+### ZOE StockBook
+
+Barcode-assisted inventory management with online product
+identification, offline SQLite storage and CSV export.
+
+Tested on a Motion F5m running Lubuntu.
+
+[StockBook documentation](plugins/stockbook/README.md)
